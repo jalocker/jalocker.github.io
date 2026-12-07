@@ -1,0 +1,40 @@
+[33mcommit 3467495735e7425b3fbb74a0226ec672740975c3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: oduor <victor.odchweya@gmail.com>
+Date:   Sat Dec 5 04:18:29 2026 +0300
+
+    update
+
+ README.md                              |  22 [32m++++++++[m[31m--------------[m
+ docs/assets/VictorOdhiamboOduor-CV.pdf | Bin [31m0[m -> [32m424702[m bytes
+ docs/assets/images/about.png           | Bin [31m6167[m -> [32m1029913[m bytes
+ docs/assets/images/profile.png         | Bin [31m16134[m -> [32m1516108[m bytes
+ docs/index.md                          |  22 [32m+++++++++[m[31m-------------[m
+ mkdocs.yml                             |   8 [32m++++[m[31m----[m
+ 6 files changed, 21 insertions(+), 31 deletions(-)
+
+[33mcommit 2d640827e2df7f419e071630cd67a1e2cf675fd5[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: jalocker <jaalocker@proton.me>
+Date:   Fri Dec 4 19:02:07 2026 +0300
+
+    Initial commit
+
+ .gitignore                                  | 210 [32m+++++++++++[m
+ LICENSE                                     |  21 [32m++[m
+ README.md                                   |  17 [32m+[m
+ docs/assets/css/extra.css                   | 114 [32m++++++[m
+ docs/assets/images/about.png                | Bin [31m0[m -> [32m6167[m bytes
+ docs/assets/images/placeholder-notebook.png | Bin [31m0[m -> [32m9825[m bytes
+ docs/assets/images/placeholder-project.png  | Bin [31m0[m -> [32m9363[m bytes
+ docs/assets/images/profile.png              | Bin [31m0[m -> [32m16134[m bytes
+ docs/contact.md                             |  32 [32m++[m
+ docs/experience.md                          |  66 [32m++++[m
+ docs/index.md                               | 122 [32m++++++[m
+ docs/projects/index.md                      |  47 [32m+++[m
+ docs/projects/sample-notebook.ipynb         | 562 [32m++++++++++++++++++++++++++++[m
+ docs/projects/sample-project.md             |  62 [32m+++[m
+ docs/publications.md                        |  46 [32m+++[m
+ environment.yml                             |  10 [32m+[m
+ mkdocs.yml                                  |  93 [32m+++++[m
+ portfolio.png                               | Bin [31m0[m -> [32m380440[m bytes
+ requirements.txt                            |   2 [32m+[m
+ 19 files changed, 1404 insertions(+)
