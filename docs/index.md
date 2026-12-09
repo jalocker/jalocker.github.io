@@ -66,6 +66,7 @@ planning. I am currently seeking opportunities in surveing and GIS around the wo
     - GDAL / OGR, GRASS GIS
     - Multispectral and SAR image analysis
     - Cloud Native Geospatial (COG, STAC, Zarr)
+    - AutoCAD
 
 -   :material-code-braces:{ .lg .middle } **Programming**
 
@@ -114,5 +115,5 @@ planning. I am currently seeking opportunities in surveing and GIS around the wo
 
 ## Connect
 
-[GitHub](https://github.com/[YOUR-GITHUB-USERNAME]){ .md-button }
+[GitHub](https://github.com/jalocker){ .md-button }
 [LinkedIn](https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]){ .md-button }
