@@ -15,31 +15,31 @@ CHECKLIST FOR THIS PAGE:
 
 ## Journal Articles
 
-1. [YOUR NAME], [CO-AUTHOR NAME], and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
+1. Victor Oduor, [CO-AUTHOR NAME], and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
 
-2. [YOUR NAME] and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
+2. Vitor Oduor and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
 
-3. [YOUR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
+3. Victor Oduor ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
 
 ---
 
 ## Conference Papers & Presentations
 
-1. [YOUR NAME] and [CO-AUTHOR NAME] ([YEAR]). "[Your presentation title]." *[Conference Name]*, [City, Country].
+1. Victor Oduor and [CO-AUTHOR NAME] ([YEAR]). "[Your presentation title]." *[Conference Name]*, Nairobi, Kenya.
 
-2. [YOUR NAME] ([YEAR]). "[Your presentation title]." *[Conference Name]*, [City, Country].
+2. Victor Oduor ([YEAR]). "[Your presentation title]." *[Conference Name]*, Nairobi, Kenya.
 
 ---
 
-## Theses
+## Final Year Project (FYP) 
 
-- [YOUR NAME] ([YEAR]). *[Your thesis title]*. [Degree type] thesis. [University Name].
+-  (2026). *[Your thesis title]*. BEng. Geospatial Engineering Project Documentation. The Technical University of Kenya - TUK.
 
 ---
 
 ## Reports & Technical Documents
 
-- [YOUR NAME] et al. ([YEAR]). *[Report title]*. [Organization Name]. [URL or DOI if available]
+- Victor Oduor et al. ([YEAR]). *[Report title]*. [Organization Name]. [URL or DOI if available]
 
 ---
 
