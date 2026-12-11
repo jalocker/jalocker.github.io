@@ -22,7 +22,7 @@ Feel free to reach out through any of the channels below.
 
 | | |
 |---|---|
-| :material-email: **Email** | [your-email@example.com](mailto:jaalocker@proton.me) |
+| :material-email: **Email** |[jaalocker@proton.me]|
 | :fontawesome-brands-github: **GitHub** | [github.com/jalocker](https://github.com/jalocker) |
 | :fontawesome-brands-linkedin: **LinkedIn** | [linkedin.com/in/[YOUR-LINKEDIN-USERNAME]](https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]) |
 
