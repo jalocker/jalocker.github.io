@@ -19,7 +19,7 @@ CHECKLIST FOR THIS PAGE:
 
 
 <div class="hero">
-  <img src="assets/images/profile.png" alt="[YOUR NAME]" class="profile-photo">
+  <img src="assets/images/profile.png" alt="[Victor Oduor]" class="profile-photo">
   <h1>Victor Oduor</h1>
   <p><strong>Geospatial Engineering Graduate</strong></p>
   <p><em>Turning spatial data into insights | Surveying | GIS | Remote Sensing | Python</em></p>
