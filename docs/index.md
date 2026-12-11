@@ -49,13 +49,13 @@ planning. I am currently seeking opportunities in surveing and GIS around the wo
 ---
 
 [View My Projects :material-arrow-right:](projects/index.md){ .md-button .md-button--primary }
-[Download CV :material-download:](assets/victorOduor-CV.pdf){ .md-button }
+[Download CV :material-download:](assets/VictorOdhiamboOduor-CV.pdf){ .md-button }
 
 
 ---
 
 ## Skills
-
+[text](assets)
 <div class="grid cards" markdown>
 
 -   :material-layers:{ .lg .middle } **GIS & Remote Sensing**
